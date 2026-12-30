@@ -41,7 +41,7 @@ Here are some ideas to get you started:
 |---|---|
 | [선착순 쿠폰 발급 시스템](https://github.com/yoonsu0325/show_me_the_cupon) | Redis 선점 + RabbitMQ 비동기 처리로 처리량 89.5% 증가 (개인) |
 | [봐봐요](https://github.com/Bwabwayo/bwabwayo) | 화상채팅 중고거래. 실시간 채팅, CI/CD 담당 (6인 팀) |
-| Oasis | 글로벌 숙박 앱. 비동기 메시징, AI 리뷰 번역·요약 담당 (SSAFY 특화 프로젝트 우수상 1등) |
+| [Oasis](https://github.com/yoonsu0325/oasis) | 글로벌 숙박 앱. 비동기 메시징, AI 리뷰 번역·요약 담당 (SSAFY 특화 프로젝트 우수상 1등) |
 
 ## 📜 Certifications
 
